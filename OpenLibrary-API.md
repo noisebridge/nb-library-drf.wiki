@@ -4,9 +4,11 @@
 
 [OpenLibrary JSON API Documentation](https://openlibrary.org/dev/docs/json_api)
 
-https://github.com/robbintt/library-org/blob/master/controller.py#L91
+[OpenLibrary Source Code](https://github.com/internetarchive/openlibrary)
 
-curl https://openlibrary.org/api/books?bibkeys=OLID:OL7581350M&jscmd=details&format=json
+[Reference from library-org nb flask app](https://github.com/robbintt/library-org/blob/master/controller.py#L91)
+
+```curl https://openlibrary.org/api/books?bibkeys=OLID:OL7581350M&jscmd=details&format=json```
 
 BUT: I found this URL on the website and it has subjects: https://openlibrary.org/books/OL1270541M.json
 
@@ -17,9 +19,9 @@ BUT: I found this URL on the website and it has subjects: https://openlibrary.or
 
 The jscmd=details gives more info
 
-https://openlibrary.org/api/books?bibkeys=OLID:OL7401880M&jscmd=details&format=json
+```https://openlibrary.org/api/books?bibkeys=OLID:OL7401880M&jscmd=details&format=json```
 
 This one seems to have subject and more typical stuff
 So maybe we need to use this now?  I need to find out.
 
-https://openlibrary.org/books/OL7401880M.json
+```https://openlibrary.org/books/OL7401880M.json```
